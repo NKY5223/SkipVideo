@@ -1,0 +1,20 @@
+html {
+	background: oklch(.2 0.02 257.846);
+	color: #fff;
+	font-family: monospace;
+}
+input, button {
+	background: #ffffff40;
+	color: inherit;
+	border: none;
+	font: inherit;
+}
+body > * {
+	display: block;
+}
+canvas {
+	image-rendering: pixelated;
+}
+video {
+	max-width: 720px;
+}
